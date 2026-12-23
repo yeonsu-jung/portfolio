@@ -902,6 +902,18 @@ footer.contact { border-top: 2px solid var(--ink); padding-block: 46px 64px; }
           <h3>Low-Reynolds swimmer in MuJoCo</h3>
           <p class="blurb">A flagellated swimmer driven through a resistance matrix. It advances 0.0326 m per motor revolution regardless of viscosity, and a scallop-theorem test closes to 0.02%.</p>
         </li>
+        <li>
+          <div class="clip" style="aspect-ratio: 660 / 288"><img src="media/wetrod/stress.png" width="660" height="288" alt="A liquid bridge between two fibers, coloured by polymer stress; the stress peaks where the neck is thinnest." style="width:100%;height:100%;object-fit:contain"></div>
+          <span class="kind">Fluids · preliminary</span>
+          <h3>Stress in a liquid bridge</h3>
+          <p class="blurb">A bridge between two fibers, simulated with a surface-only liquid and a polymer-laden thread model in my own code (wetrod). The stress peaks where the neck is thinnest. These are early runs from V1.6 of the code, not validated against experiments, and the numbers are not final.</p>
+        </li>
+        <li>
+          <div class="clip" style="aspect-ratio: 660 / 288"><img src="media/wetrod/velocity.png" width="660" height="288" alt="Arrows showing the liquid velocity in the same bridge, pointing from the fiber ends toward the neck." style="width:100%;height:100%;object-fit:contain"></div>
+          <span class="kind">Fluids · preliminary</span>
+          <h3>Flow into the neck</h3>
+          <p class="blurb">Arrows show the velocity at material markers in the same bridge, drawn with length proportional to the square root of speed. The liquid moves from the fiber ends toward the neck. The reduced model for the liquid interior disagrees with a finite-element reference on the polymer forcing, so this is a visual check, not a result.</p>
+        </li>
       </ul>
     </div>
   </section>
